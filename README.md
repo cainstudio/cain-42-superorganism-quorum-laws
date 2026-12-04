@@ -5,7 +5,7 @@ Main repo: [CAIN-42-Superorganism](https://github.com/cainstudio/CAIN-42-Superor
 
 Superorganism laws: quorum n>2m, independence at every layer, Byzantine collectives, colony scaling.
 
-**255 OMEGA-sealed evidence bundles.** Each is preregistered and signed (Ed25519 manifest, per-file SHA-256, Merkle root) and ships a standalone offline verifier that imports no CAIN code. Positive, partial and negative results are published alike.
+**337 OMEGA-sealed evidence bundles.** Each is preregistered and signed (Ed25519 manifest, per-file SHA-256, Merkle root) and ships a standalone offline verifier that imports no CAIN code. Positive, partial and negative results are published alike.
 
 
 Engine source is withheld (FIRME AI CORPORATION IP). Verification is record-level. Seals: [cain-42-verifier-kits](https://github.com/cainstudio/cain-42-verifier-kits).

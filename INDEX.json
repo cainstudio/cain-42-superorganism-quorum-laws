@@ -420,6 +420,316 @@
   "live_url": "https://clawx.click/evidence/cev-evaluator-quorum-2026-11-29/"
  },
  {
+  "bundle": "e469-ebq-experiment-queue-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000817",
+  "sealed_at": "2026-11-28T20:56:43Z",
+  "sealed_merkle_root": "6f8d5e64b70419401b460d6887ede5973d41fdf1e2072c2d766ac0aa07a96907",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e469-ebq-experiment-queue-2026-11-28/"
+ },
+ {
+  "bundle": "e468-evs-evaluation-commitment-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000812",
+  "sealed_at": "2026-11-28T20:22:47Z",
+  "sealed_merkle_root": "d7e97949c6c7bdc353bba0b811e368d8633bba0d6e3e7163df52a7e9fe986f52",
+  "current_root_matches_seal": true,
+  "files": 24,
+  "live_url": "https://clawx.click/evidence/e468-evs-evaluation-commitment-2026-11-28/"
+ },
+ {
+  "bundle": "e466-nfc-nonstationary-forecast-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000811",
+  "sealed_at": "2026-11-28T20:22:07Z",
+  "sealed_merkle_root": "57bb4a084da09cf86da6a6d8fc1a9bbd3ff4be788bd0533597070de5602be20d",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e466-nfc-nonstationary-forecast-2026-11-28/"
+ },
+ {
+  "bundle": "e467-rpl-reproduction-gate-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000810",
+  "sealed_at": "2026-11-28T20:13:20Z",
+  "sealed_merkle_root": "f2a64f445debd7f5034a682681091834fd17e563afff745e70f1031d4373714c",
+  "current_root_matches_seal": true,
+  "files": 24,
+  "live_url": "https://clawx.click/evidence/e467-rpl-reproduction-gate-2026-11-28/"
+ },
+ {
+  "bundle": "e467-esr-escrow-lifecycle-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000809",
+  "sealed_at": "2026-11-28T20:12:24Z",
+  "sealed_merkle_root": "1e21b3aecca23fd1c14f540f1726be14ab07af437fb6c76df4ce2f6fadb65a75",
+  "current_root_matches_seal": true,
+  "files": 23,
+  "live_url": "https://clawx.click/evidence/e467-esr-escrow-lifecycle-2026-11-28/"
+ },
+ {
+  "bundle": "e466-prc-experiment-contract-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000805",
+  "sealed_at": "2026-11-28T19:49:33Z",
+  "sealed_merkle_root": "6ad0cd322db58f1eed882e327909b9969fcb95b95210472841ce31caab42a759",
+  "current_root_matches_seal": true,
+  "files": 24,
+  "live_url": "https://clawx.click/evidence/e466-prc-experiment-contract-2026-11-28/"
+ },
+ {
+  "bundle": "e465-tse-test-set-escrow-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000804",
+  "sealed_at": "2026-11-28T19:25:59Z",
+  "sealed_merkle_root": "4a589930c8b1dbf9c6e8d0c37b3c4315ea7eeb83b73794f3f51eef29bc3bac51",
+  "current_root_matches_seal": true,
+  "files": 24,
+  "live_url": "https://clawx.click/evidence/e465-tse-test-set-escrow-2026-11-28/"
+ },
+ {
+  "bundle": "e465-cfs-calibrated-forecast-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000803",
+  "sealed_at": "2026-11-28T19:25:19Z",
+  "sealed_merkle_root": "94de42eea2ac3a9e56373d5b7650d15b9315a7424a1a8ff08c80daf2d25fb768",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e465-cfs-calibrated-forecast-2026-11-28/"
+ },
+ {
+  "bundle": "e464-evg-bounded-memory-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000802",
+  "sealed_at": "2026-11-28T19:21:04Z",
+  "sealed_merkle_root": "57e75dc630711d94f2489b99ce5561f698d3ba2a9e8d486fdd85d9fb54908039",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e464-evg-bounded-memory-2026-11-28/"
+ },
+ {
+  "bundle": "e465-ebl-experiment-budget-ledger-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000801",
+  "sealed_at": "2026-11-28T19:20:33Z",
+  "sealed_merkle_root": "13808b7d8c3aedeae539fc570bb50b33a225db989eea6fdaf2fa95761c47ea6a",
+  "current_root_matches_seal": true,
+  "files": 24,
+  "live_url": "https://clawx.click/evidence/e465-ebl-experiment-budget-ledger-2026-11-28/"
+ },
+ {
+  "bundle": "e464-tcl-team-contract-lease-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000795",
+  "sealed_at": "2026-11-28T16:34:32Z",
+  "sealed_merkle_root": "a3fe72fa551749682f56c5ecc1084e35d6ae07d17a9bc55622c7ee8e59b789d8",
+  "current_root_matches_seal": true,
+  "files": 23,
+  "live_url": "https://clawx.click/evidence/e464-tcl-team-contract-lease-2026-11-28/"
+ },
+ {
+  "bundle": "e464-promotion-gate-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000794",
+  "sealed_at": "2026-11-28T16:34:25Z",
+  "sealed_merkle_root": "d2e152bc62fd0ee72e682abc103329bd702db55dd65838d7a6f44708c6845982",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e464-promotion-gate-2026-11-28/"
+ },
+ {
+  "bundle": "e464-hdo-handoff-dividend-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000792",
+  "sealed_at": "2026-11-28T16:30:45Z",
+  "sealed_merkle_root": "6ce0a83c57c5723a9417ca9898b419148f7a8c9a2f8b0749d9177019b13c992f",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e464-hdo-handoff-dividend-2026-11-28/"
+ },
+ {
+  "bundle": "e464-truth-maintenance-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000791",
+  "sealed_at": "2026-11-28T16:29:13Z",
+  "sealed_merkle_root": "5f287ab92412b04212471bc2c40baf5cf41c9d28cf96ca5685e5b5026bcf9001",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e464-truth-maintenance-2026-11-28/"
+ },
+ {
+  "bundle": "e463-discovery-ledger-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000788",
+  "sealed_at": "2026-11-28T15:25:56Z",
+  "sealed_merkle_root": "a01d0377148b4d46de24a97c793a74bde5e68f852dd63bd6b950c31ba3a5e96b",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e463-discovery-ledger-2026-11-28/"
+ },
+ {
+  "bundle": "e463-selective-action-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000787",
+  "sealed_at": "2026-11-28T15:21:13Z",
+  "sealed_merkle_root": "2654a6c705649921a1752b7f66a3e1216b8cb0a0bbfa0c7e8df0957b91465c32",
+  "current_root_matches_seal": true,
+  "files": 24,
+  "live_url": "https://clawx.click/evidence/e463-selective-action-2026-11-28/"
+ },
+ {
+  "bundle": "e463-tct-team-contract-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000786",
+  "sealed_at": "2026-11-28T15:19:55Z",
+  "sealed_merkle_root": "aef94bb5bfffc11be3e6985644726507bf0220f336b96378c85f2a2a1be81908",
+  "current_root_matches_seal": true,
+  "files": 23,
+  "live_url": "https://clawx.click/evidence/e463-tct-team-contract-2026-11-28/"
+ },
+ {
+  "bundle": "e463-cdm-coverage-dividend-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000785",
+  "sealed_at": "2026-11-28T15:19:39Z",
+  "sealed_merkle_root": "0ea8ff1ff0719e417694739ec2417ce2a7bf419a662511531f0471f3688ccd3b",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e463-cdm-coverage-dividend-2026-11-28/"
+ },
+ {
+  "bundle": "e461-halo-hedged-alignment-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000784",
+  "sealed_at": "2026-11-28T15:14:54Z",
+  "sealed_merkle_root": "93f46e9f566275b89ac957bc0a5f88436d7d9e6df60433ddaa1da8a8c6a88ac0",
+  "current_root_matches_seal": true,
+  "files": 24,
+  "live_url": "https://clawx.click/evidence/e461-halo-hedged-alignment-2026-11-28/"
+ },
+ {
+  "bundle": "e462-alpha-ledger-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000781",
+  "sealed_at": "2026-11-28T14:55:23Z",
+  "sealed_merkle_root": "a84582dc110b641fa1e845ad048f2cd5b5f7416fae5b2c93404b805ac9d19908",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e462-alpha-ledger-2026-11-28/"
+ },
+ {
+  "bundle": "e461-osr-open-set-routing-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000779",
+  "sealed_at": "2026-11-28T14:41:14Z",
+  "sealed_merkle_root": "4735349f07965459d7b58bec7d8feb5bcfbc7b6ce5f19bca56cdfdc4dc33ec45",
+  "current_root_matches_seal": true,
+  "files": 23,
+  "live_url": "https://clawx.click/evidence/e461-osr-open-set-routing-2026-11-28/"
+ },
+ {
+  "bundle": "e461-credit-ledger-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000778",
+  "sealed_at": "2026-11-28T14:40:10Z",
+  "sealed_merkle_root": "24b95903dada9277c117002ef65bed7aeaac5d9aa21ac3b8323a412f0b6af2fe",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e461-credit-ledger-2026-11-28/"
+ },
+ {
+  "bundle": "e461m-budget-routing-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000777",
+  "sealed_at": "2026-11-28T14:38:38Z",
+  "sealed_merkle_root": "c2fbf8b747ae45fce18e86d01115209651679254e339364a7c377f862ed88c8e",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e461m-budget-routing-2026-11-28/"
+ },
+ {
+  "bundle": "e459m-nonstationary-routing-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000776",
+  "sealed_at": "2026-11-28T14:12:36Z",
+  "sealed_merkle_root": "25338f72aab6f6205d1a4648328e8aa4299edf39ce3e7de2a66448b6a33b3e82",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e459m-nonstationary-routing-2026-11-28/"
+ },
+ {
+  "bundle": "e460-aln-two-sided-alignment-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000775",
+  "sealed_at": "2026-11-28T14:02:42Z",
+  "sealed_merkle_root": "98bf84b489bd4d6825d169786cd5419779cfd43fa2105ab9c496640820ce48d8",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e460-aln-two-sided-alignment-2026-11-28/"
+ },
+ {
+  "bundle": "e460m-memory-conformance-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000774",
+  "sealed_at": "2026-11-28T13:58:28Z",
+  "sealed_merkle_root": "ce607a8107cd0b0af1715fcf281cc4dbcb2df8c42e98c7cd203c918f46f398fa",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e460m-memory-conformance-2026-11-28/"
+ },
+ {
+  "bundle": "e459c-contrast-set-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000770",
+  "sealed_at": "2026-11-28T13:43:40Z",
+  "sealed_merkle_root": "e3a96c0207809fdbb37c8952b38d2dc5db9a066b5f188922b0263cfa42f43ee7",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e459c-contrast-set-2026-11-28/"
+ },
+ {
+  "bundle": "e458-xfr-abstraction-transfer-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000767",
+  "sealed_at": "2026-11-28T13:35:41Z",
+  "sealed_merkle_root": "1077b26cde4775b2c1b1b975bf734f5efb2a6a4d2f580982ff3400a137b80992",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e458-xfr-abstraction-transfer-2026-11-28/"
+ },
+ {
+  "bundle": "e457m-scope-certified-repair-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000765",
+  "sealed_at": "2026-11-28T13:29:14Z",
+  "sealed_merkle_root": "45b1c1c09c5453e6e7ed84359f698aa74cbf46b523ef0079e5c6155449b39d2b",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e457m-scope-certified-repair-2026-11-28/"
+ },
+ {
+  "bundle": "e458p-cause-set-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000763",
+  "sealed_at": "2026-11-28T13:27:19Z",
+  "sealed_merkle_root": "bde380a68ffd1f77ba2203cba39081f02790c7b12c56b315696ce18ff55e58ec",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e458p-cause-set-2026-11-28/"
+ },
+ {
+  "bundle": "e457c-skill-card-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000729",
+  "sealed_at": "2026-11-28T13:05:29Z",
+  "sealed_merkle_root": "a49546ade8e8789f6c7f7214be219c41993c1fca146572f1a6ee5d40910afa3e",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e457c-skill-card-2026-11-28/"
+ },
+ {
   "bundle": "cmj-colony-merge-2026-11-28",
   "repo": "cain-42-trust-fabric-evidence",
   "seal": "OMEGA-000000728",
@@ -428,6 +738,36 @@
   "current_root_matches_seal": true,
   "files": 19,
   "live_url": "https://clawx.click/evidence/cmj-colony-merge-2026-11-28/"
+ },
+ {
+  "bundle": "e456s-organism-scheduler-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000726",
+  "sealed_at": "2026-11-28T12:46:11Z",
+  "sealed_merkle_root": "110a5618fec927b4bc83bb4644d24e725c497ecb9570016ea27fbbb44be83a38",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e456s-organism-scheduler-2026-11-28/"
+ },
+ {
+  "bundle": "e455r-stopping-rule-2026-11-28",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000724",
+  "sealed_at": "2026-11-28T12:44:13Z",
+  "sealed_merkle_root": "792c7eca820e175ec3163ca2ccee9eed47176bf24419f69687c122d3d12a16e5",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e455r-stopping-rule-2026-11-28/"
+ },
+ {
+  "bundle": "e455m-derivational-repair-2026-11-27",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000723",
+  "sealed_at": "2026-11-28T12:43:53Z",
+  "sealed_merkle_root": "8f3c318d2779943fc0969e5aed2410f6c31913dd0d6340cc76bfe32908efdee3",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e455m-derivational-repair-2026-11-27/"
  },
  {
   "bundle": "e454n-vote-action-binding-2026-11-27",
@@ -1118,6 +1458,486 @@
   "current_root_matches_seal": true,
   "files": 21,
   "live_url": "https://clawx.click/evidence/e421d-three-host-distributed-2026-11-27/"
+ },
+ {
+  "bundle": "e413m-verified-memory-2026-11-27",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000571",
+  "sealed_at": "2026-11-27T13:37:38Z",
+  "sealed_merkle_root": "c18c545c2bf434daf70a82d6c349a3d33503c3d2aefe16e2b290530d2f2268f1",
+  "current_root_matches_seal": true,
+  "files": 36,
+  "live_url": "https://clawx.click/evidence/e413m-verified-memory-2026-11-27/"
+ },
+ {
+  "bundle": "e405z-frozen-exploration-2026-11-27",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000570",
+  "sealed_at": "2026-11-27T13:35:53Z",
+  "sealed_merkle_root": "21bd2ff17f92cd7138cb97e135331d9c346c5f5a34bee263955b648431ef0cab",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e405z-frozen-exploration-2026-11-27/"
+ },
+ {
+  "bundle": "e418m-partition-recovery-2026-11-27",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000567",
+  "sealed_at": "2026-11-27T13:29:02Z",
+  "sealed_merkle_root": "b6dda320438dc65e03fea260ac9e85a01293018015c17a515eaafe56e4a71777",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e418m-partition-recovery-2026-11-27/"
+ },
+ {
+  "bundle": "e405x-controlled-drift-2026-11-27",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000566",
+  "sealed_at": "2026-11-27T13:27:05Z",
+  "sealed_merkle_root": "4bce92c5bbef71e263fbe6e7835e71f13969574705c5691d627c69201209133d",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e405x-controlled-drift-2026-11-27/"
+ },
+ {
+  "bundle": "e414q-byzantine-tolerance-2026-11-27",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000565",
+  "sealed_at": "2026-11-27T13:25:02Z",
+  "sealed_merkle_root": "27a1c218af99467874891e502f7fc431610289bacf1b7d497bd83fdf47c5a205",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e414q-byzantine-tolerance-2026-11-27/"
+ },
+ {
+  "bundle": "e411m-dedup-shared-memory-rsi-2026-11-27",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000564",
+  "sealed_at": "2026-11-27T13:15:48Z",
+  "sealed_merkle_root": "9db20759f24e2bae36d25c0d9a7a10cd674ed07f0b9d55501075cae9a3cc2451",
+  "current_root_matches_seal": true,
+  "files": 28,
+  "live_url": "https://clawx.click/evidence/e411m-dedup-shared-memory-rsi-2026-11-27/"
+ },
+ {
+  "bundle": "e405m-drift-breaks-champion-2026-11-27",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000563",
+  "sealed_at": "2026-11-27T13:15:11Z",
+  "sealed_merkle_root": "462aad994c76f267c7cb24df78a52c03615d9023c0da89be031f7ce7e367b8c0",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e405m-drift-breaks-champion-2026-11-27/"
+ },
+ {
+  "bundle": "e416r-code-rsi-crosshost-2026-11-27",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000562",
+  "sealed_at": "2026-11-27T13:14:16Z",
+  "sealed_merkle_root": "1f93eb05be5fa76230284a4f5ffb9013d08226438655b4d9799e5408dcb1b147",
+  "current_root_matches_seal": true,
+  "files": 23,
+  "live_url": "https://clawx.click/evidence/e416r-code-rsi-crosshost-2026-11-27/"
+ },
+ {
+  "bundle": "e412m-verified-memory-2026-11-27",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000560",
+  "sealed_at": "2026-11-27T13:06:37Z",
+  "sealed_merkle_root": "f7646f20858e0e8485985673a0978b12fc6ad67aa7c15e25cf98130539c1b9d0",
+  "current_root_matches_seal": true,
+  "files": 38,
+  "live_url": "https://clawx.click/evidence/e412m-verified-memory-2026-11-27/"
+ },
+ {
+  "bundle": "e417m-cross-host-memory-rsi-2026-11-27",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000559",
+  "sealed_at": "2026-11-27T13:05:15Z",
+  "sealed_merkle_root": "5ad97bf6436b32cd54797e7bf48ee1c3a47b58a11e37234747e8e0b963b71605",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e417m-cross-host-memory-rsi-2026-11-27/"
+ },
+ {
+  "bundle": "e410m-shared-memory-rsi-2026-11-27",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000558",
+  "sealed_at": "2026-11-27T12:57:48Z",
+  "sealed_merkle_root": "432ab0a5770669e9388a53739ff909f82da986623cf8477904d52f66a65e7f6b",
+  "current_root_matches_seal": true,
+  "files": 33,
+  "live_url": "https://clawx.click/evidence/e410m-shared-memory-rsi-2026-11-27/"
+ },
+ {
+  "bundle": "e404m-shared-memory-rsi-drift-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000555",
+  "sealed_at": "2026-11-27T12:45:55Z",
+  "sealed_merkle_root": "ca9297476318656b0c04afa3a68de1c12626a24ab4385bfc6ec67bbc27620a37",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e404m-shared-memory-rsi-drift-2026-11-26/"
+ },
+ {
+  "bundle": "e408r-shared-memory-rsi-2026-11-27",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000554",
+  "sealed_at": "2026-11-27T12:38:51Z",
+  "sealed_merkle_root": "cef2d260871d39f03f7d95c15615aaedb9fb624fb2a1f78f58dbb399e5cddd81",
+  "current_root_matches_seal": true,
+  "files": 30,
+  "live_url": "https://clawx.click/evidence/e408r-shared-memory-rsi-2026-11-27/"
+ },
+ {
+  "bundle": "e403m-governed-memory-rsi-2026-11-27",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000553",
+  "sealed_at": "2026-11-27T12:30:57Z",
+  "sealed_merkle_root": "7924dc72d6e0bfc94d67abe739f3699353b668eca801dde2f2be3aec582a0282",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e403m-governed-memory-rsi-2026-11-27/"
+ },
+ {
+  "bundle": "e398q-qualifier-integrity-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000475",
+  "sealed_at": "2026-11-26T20:41:55Z",
+  "sealed_merkle_root": "30832b733b6f7424c333ebc930dd1ce7cdd037b6ec229e0025e80d493f7e0a69",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e398q-qualifier-integrity-2026-11-26/"
+ },
+ {
+  "bundle": "e402c-identity-regeneration-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000474",
+  "sealed_at": "2026-11-26T20:29:16Z",
+  "sealed_merkle_root": "137942a34582ffaa18c20a94a25d491f6ec24269b495032934d414406cbbf85c",
+  "current_root_matches_seal": true,
+  "files": 8,
+  "live_url": "https://clawx.click/evidence/e402c-identity-regeneration-2026-11-26/"
+ },
+ {
+  "bundle": "e401m-grant-attenuation-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000473",
+  "sealed_at": "2026-11-26T20:23:11Z",
+  "sealed_merkle_root": "598d02f67cde0c362ae3f0623a4b58de9350e3ad8d606990dffd419cc3b3c21c",
+  "current_root_matches_seal": true,
+  "files": 25,
+  "live_url": "https://clawx.click/evidence/e401m-grant-attenuation-2026-11-26/"
+ },
+ {
+  "bundle": "e402r-cross-host-epochs-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000472",
+  "sealed_at": "2026-11-26T20:20:35Z",
+  "sealed_merkle_root": "1d65aada7ec86ab2767a1e8d765f6d8fb0562c003a4aeb290b6cc2b4a8867c8d",
+  "current_root_matches_seal": true,
+  "files": 24,
+  "live_url": "https://clawx.click/evidence/e402r-cross-host-epochs-2026-11-26/"
+ },
+ {
+  "bundle": "e401-epoch-key-continuity-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000469",
+  "sealed_at": "2026-11-26T20:18:51Z",
+  "sealed_merkle_root": "44881ddcaa2b676c8ca551e42f55b12a544c1d98185cec6d095b71f4b6e29d4d",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e401-epoch-key-continuity-2026-11-26/"
+ },
+ {
+  "bundle": "e400c-public-credibility-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000467",
+  "sealed_at": "2026-11-26T20:13:43Z",
+  "sealed_merkle_root": "67d2b272ec6ac8512bb46769d5fba46082b3ee47952247a10ab5376a68950533",
+  "current_root_matches_seal": true,
+  "files": 8,
+  "live_url": "https://clawx.click/evidence/e400c-public-credibility-2026-11-26/"
+ },
+ {
+  "bundle": "e400r-chained-epochs-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000466",
+  "sealed_at": "2026-11-26T20:09:37Z",
+  "sealed_merkle_root": "b7f61ae134ba91b53f1271071ce0faa69a430f4121220f957a2bed8e000ccded",
+  "current_root_matches_seal": true,
+  "files": 26,
+  "live_url": "https://clawx.click/evidence/e400r-chained-epochs-2026-11-26/"
+ },
+ {
+  "bundle": "e399r-cross-host-proof-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000464",
+  "sealed_at": "2026-11-26T20:01:22Z",
+  "sealed_merkle_root": "ccf0388fa5d9484dcfa84e37e4cfb0a555d43e883a45659dcc608f949d040412",
+  "current_root_matches_seal": true,
+  "files": 26,
+  "live_url": "https://clawx.click/evidence/e399r-cross-host-proof-2026-11-26/"
+ },
+ {
+  "bundle": "e389-correlated-failures-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000463",
+  "sealed_at": "2026-11-26T20:01:14Z",
+  "sealed_merkle_root": "e80cda2d606dc1f9c474ab68a04ced98cb9e04be4be6ffd019564bbc7dc8442f",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e389-correlated-failures-2026-11-26/"
+ },
+ {
+  "bundle": "e398m-revocation-freshness-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000462",
+  "sealed_at": "2026-11-26T19:58:12Z",
+  "sealed_merkle_root": "464da062e9b9201dc4e8a467e3dcdd6d23806382cbfbc4c086a6152604b625c9",
+  "current_root_matches_seal": true,
+  "files": 25,
+  "live_url": "https://clawx.click/evidence/e398m-revocation-freshness-2026-11-26/"
+ },
+ {
+  "bundle": "e397m-client-enforced-scope-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000459",
+  "sealed_at": "2026-11-26T19:34:45Z",
+  "sealed_merkle_root": "be1235930059f9fec09945a0866308af17bd8c72ac692d03aaa43262e88da7b0",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e397m-client-enforced-scope-2026-11-26/"
+ },
+ {
+  "bundle": "e397r-per-replica-proofs-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000458",
+  "sealed_at": "2026-11-26T19:31:30Z",
+  "sealed_merkle_root": "4a2c24cf526611eada7b32fe1a1a616cb870ff8d83d7c0f7e7a11a30be4f9e1f",
+  "current_root_matches_seal": true,
+  "files": 26,
+  "live_url": "https://clawx.click/evidence/e397r-per-replica-proofs-2026-11-26/"
+ },
+ {
+  "bundle": "e388-quorum-frontier-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000456",
+  "sealed_at": "2026-11-26T19:24:44Z",
+  "sealed_merkle_root": "e0337740883a9b2fe7e4ee125a24bbe2a6383d4ecb1b4ad4b29b0d7e1a486501",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e388-quorum-frontier-2026-11-26/"
+ },
+ {
+  "bundle": "e387f-fallible-conflict-auditor-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000455",
+  "sealed_at": "2026-11-26T19:16:53Z",
+  "sealed_merkle_root": "54437d6bf6f1c73b65bc1db4f4688424310fabcd519558987a6474dc26b05e93",
+  "current_root_matches_seal": true,
+  "files": 18,
+  "live_url": "https://clawx.click/evidence/e387f-fallible-conflict-auditor-2026-11-26/"
+ },
+ {
+  "bundle": "e396r-replicated-apply-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000454",
+  "sealed_at": "2026-11-26T19:15:37Z",
+  "sealed_merkle_root": "8a9e81cf7954043e7e58653e9b17b9fec24d8e7f92faadd175fc3664af55e959",
+  "current_root_matches_seal": true,
+  "files": 26,
+  "live_url": "https://clawx.click/evidence/e396r-replicated-apply-2026-11-26/"
+ },
+ {
+  "bundle": "e395m-selective-disclosure-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000453",
+  "sealed_at": "2026-11-26T19:13:23Z",
+  "sealed_merkle_root": "e1587d4238f882b67f242d5711fd4f2b8e9077c503900cc07400aab8b2073939",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e395m-selective-disclosure-2026-11-26/"
+ },
+ {
+  "bundle": "e387-anchor-quorum-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000451",
+  "sealed_at": "2026-11-26T19:07:32Z",
+  "sealed_merkle_root": "497887461cdb41d43630eea2d84890101e6f345e24de5c7931c55d1b319e1aad",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e387-anchor-quorum-2026-11-26/"
+ },
+ {
+  "bundle": "e393m-quorum-ordered-memory-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000450",
+  "sealed_at": "2026-11-26T19:03:48Z",
+  "sealed_merkle_root": "50dcf710fa7d0477737fac028f8f0246a82c71a8a67e7851e0f76335167f44e2",
+  "current_root_matches_seal": true,
+  "files": 31,
+  "live_url": "https://clawx.click/evidence/e393m-quorum-ordered-memory-2026-11-26/"
+ },
+ {
+  "bundle": "e393s-shared-memory-doctrine-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000449",
+  "sealed_at": "2026-11-26T18:59:46Z",
+  "sealed_merkle_root": "a7c7169c51f52073aaeb42d351cd041b70a5e8a35842b63ec793f89b26cbba6d",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e393s-shared-memory-doctrine-2026-11-26/"
+ },
+ {
+  "bundle": "e386f-cross-domain-conflict-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000448",
+  "sealed_at": "2026-11-26T18:59:38Z",
+  "sealed_merkle_root": "dba3578a84aa0fab243580223fc0e63ad78c48194ef270437448758e4f45c6e4",
+  "current_root_matches_seal": true,
+  "files": 18,
+  "live_url": "https://clawx.click/evidence/e386f-cross-domain-conflict-2026-11-26/"
+ },
+ {
+  "bundle": "e394m-compaction-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000447",
+  "sealed_at": "2026-11-26T18:58:22Z",
+  "sealed_merkle_root": "1b8b2eeae73c8d9eab33a97ce2b1bf8dab1c1e352f401d0722265f47a18134d9",
+  "current_root_matches_seal": true,
+  "files": 22,
+  "live_url": "https://clawx.click/evidence/e394m-compaction-2026-11-26/"
+ },
+ {
+  "bundle": "e385-anchor-lag-window-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000445",
+  "sealed_at": "2026-11-26T18:51:20Z",
+  "sealed_merkle_root": "c4357114e240e7bbba495029748a40ffe73d7de257e719d2b1dacb019deb6bc8",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e385-anchor-lag-window-2026-11-26/"
+ },
+ {
+  "bundle": "e392m-two-host-memory-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000443",
+  "sealed_at": "2026-11-26T18:48:14Z",
+  "sealed_merkle_root": "8b59b481051325725a1527c662e5ee968aad5469aca2494ad80d531ed1a728d0",
+  "current_root_matches_seal": true,
+  "files": 29,
+  "live_url": "https://clawx.click/evidence/e392m-two-host-memory-2026-11-26/"
+ },
+ {
+  "bundle": "e384f-durable-federated-memory-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000442",
+  "sealed_at": "2026-11-26T18:46:11Z",
+  "sealed_merkle_root": "73e4909c80de541b9fac9b3f2f97cd5b870ede2b4d2f3d54d6a6a382ef8ca78a",
+  "current_root_matches_seal": true,
+  "files": 18,
+  "live_url": "https://clawx.click/evidence/e384f-durable-federated-memory-2026-11-26/"
+ },
+ {
+  "bundle": "e392a-disagreement-audit-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000440",
+  "sealed_at": "2026-11-26T18:44:08Z",
+  "sealed_merkle_root": "afcf39bcc6873e6c4c2dbf86de6adcd89a1d2f61f168ed09e8772763e7b72422",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e392a-disagreement-audit-2026-11-26/"
+ },
+ {
+  "bundle": "e384m-effect-intent-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000439",
+  "sealed_at": "2026-11-26T18:43:54Z",
+  "sealed_merkle_root": "936dab02626f54d45a1966b8e751d6c619a70fce391db82e27c2c6e58b1c714f",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e384m-effect-intent-2026-11-26/"
+ },
+ {
+  "bundle": "e383-closed-loop-meta-rsi-python-repair-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000438",
+  "sealed_at": "2026-11-26T18:41:53Z",
+  "sealed_merkle_root": "df24a56c18a5a341e3f6c4b451e2c97e35bd3f6993a5e3e45fb7474ccb0cdd52",
+  "current_root_matches_seal": true,
+  "files": 13,
+  "live_url": "https://clawx.click/evidence/e383-closed-loop-meta-rsi-python-repair-2026-11-26/"
+ },
+ {
+  "bundle": "e391m-quorum-sealed-memory-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000437",
+  "sealed_at": "2026-11-26T18:31:09Z",
+  "sealed_merkle_root": "7dd4f5f3ff9b3ae3271edd4b9788882e4ec133c980af33dda7136af0a24ae929",
+  "current_root_matches_seal": true,
+  "files": 27,
+  "live_url": "https://clawx.click/evidence/e391m-quorum-sealed-memory-2026-11-26/"
+ },
+ {
+  "bundle": "e382f-federated-memory-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000436",
+  "sealed_at": "2026-11-26T18:30:40Z",
+  "sealed_merkle_root": "f6ab17da4e21e5e10a0eec36bc4bdef7ebe6662add89a4f62a6768be9689a102",
+  "current_root_matches_seal": true,
+  "files": 18,
+  "live_url": "https://clawx.click/evidence/e382f-federated-memory-2026-11-26/"
+ },
+ {
+  "bundle": "e382-memory-equivocation-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000435",
+  "sealed_at": "2026-11-26T18:29:52Z",
+  "sealed_merkle_root": "08c0c117e29786a1bd9a443ed64b3278cf5e42870d5c400150390d0c0d85c9a4",
+  "current_root_matches_seal": true,
+  "files": 19,
+  "live_url": "https://clawx.click/evidence/e382-memory-equivocation-2026-11-26/"
+ },
+ {
+  "bundle": "e382m-writer-quorum-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000433",
+  "sealed_at": "2026-11-26T18:29:52Z",
+  "sealed_merkle_root": "5456ff55dd04d390a95ab413a16b4b23442ec71898ac2d8326f58d07a0da09a1",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e382m-writer-quorum-2026-11-26/"
+ },
+ {
+  "bundle": "e383m-durable-memory-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000434",
+  "sealed_at": "2026-11-26T18:29:52Z",
+  "sealed_merkle_root": "3f8c34a7063eafc88c03a736798651cb891f5133bd1fc0d5c06f2ed938c7bcbf",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e383m-durable-memory-2026-11-26/"
+ },
+ {
+  "bundle": "e381m-shared-memory-missions-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000432",
+  "sealed_at": "2026-11-26T18:10:23Z",
+  "sealed_merkle_root": "7719d8171ed7777c11d597552088e4b8395bf92cbe293705ab23e3cf6f6dc118",
+  "current_root_matches_seal": true,
+  "files": 20,
+  "live_url": "https://clawx.click/evidence/e381m-shared-memory-missions-2026-11-26/"
+ },
+ {
+  "bundle": "e380m-shared-memory-2026-11-26",
+  "repo": "cain-42-superorganism-quorum-laws",
+  "seal": "OMEGA-000000431",
+  "sealed_at": "2026-11-26T18:10:09Z",
+  "sealed_merkle_root": "5fa921b639b602fc7db444b490a923cf4b6d6242ceb60d889ed23625db9064f7",
+  "current_root_matches_seal": true,
+  "files": 21,
+  "live_url": "https://clawx.click/evidence/e380m-shared-memory-2026-11-26/"
  },
  {
   "bundle": "e378a-effect-size-2026-11-26",
