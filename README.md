@@ -5,7 +5,7 @@ Main repo: [CAIN-42-Superorganism](https://github.com/cainstudio/CAIN-42-Superor
 
 Superorganism laws: quorum n>2m, independence at every layer, Byzantine collectives, colony scaling.
 
-**119 OMEGA-sealed evidence bundles.** Each is preregistered and signed (Ed25519 manifest, per-file SHA-256, Merkle root) and ships a standalone offline verifier that imports no CAIN code. Positive, partial and negative results are published alike.
+**255 OMEGA-sealed evidence bundles.** Each is preregistered and signed (Ed25519 manifest, per-file SHA-256, Merkle root) and ships a standalone offline verifier that imports no CAIN code. Positive, partial and negative results are published alike.
 
 
 Engine source is withheld (FIRME AI CORPORATION IP). Verification is record-level. Seals: [cain-42-verifier-kits](https://github.com/cainstudio/cain-42-verifier-kits).
@@ -146,3 +146,5 @@ python3 verify_all.py ksr28      # one bundle, full
 | [`e357a-anchor-before-accept-2026-11-26`](bundles/e357a-anchor-before-accept-2026-11-26/) | OMEGA-000000372 | 2026-11-26 |
 | [`e356-superorganism-name-2026-11-26`](bundles/e356-superorganism-name-2026-11-26/) | OMEGA-000000370 | 2026-11-26 |
 | [`e355a-pbft-anchored-ledger-2026-11-26`](bundles/e355a-pbft-anchored-ledger-2026-11-26/) | OMEGA-000000369 | 2026-11-26 |
+
+**Start with the scoped doctrine:** [SUPERORGANISM.md](SUPERORGANISM.md) — the seven conditions, their falsifiers, and the negatives kept beside them.
